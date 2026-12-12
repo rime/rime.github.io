@@ -5,8 +5,27 @@
     <link rel="self" type="application/atom+xml" href="https://rime.im/tags/plum/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://rime.im"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2018-04-22T22:28:54+00:00</updated>
+    <updated>2026-12-12T00:00:00+00:00</updated>
     <id>https://rime.im/tags/plum/atom.xml</id>
+    <entry xml:lang="zh">
+        <title>新一代 Rime 輸入法配方管理器：rime-cli 登場</title>
+        <published>2026-12-12T00:00:00+00:00</published>
+        <updated>2026-12-12T00:00:00+00:00</updated>
+        
+        <author>
+          <name>佛振@式恕堂</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://rime.im/blog/rime-recipe-manager/"/>
+        <id>https://rime.im/blog/rime-recipe-manager/</id>
+        
+        <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;八張機，諸般法帖聚成畦。百樣巧工如壘木，隨意拆合，層見疊出，萬變總相宜。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;八年前的清明假期，我寫下了&lt;a href=&quot;/blog/rime-configuration-manager/&quot;&gt;《新譜的 Rime 輸入法配置管理器》&lt;/a&gt;，推出以 bash 腳本實現的 &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/plum&quot;&gt;東風破 &lt;code&gt;/plum/&lt;/code&gt;&lt;/a&gt;，並在文末畫下幾張大餅：聲明式配方步驟、參數化補丁、單份配方一鍵部署，以及可供圖形化前端複用的基礎層。&lt;/p&gt;
+&lt;p&gt;如今，在 &lt;code&gt;R²ime&lt;/code&gt; 計劃「八張機：配方組合構建」的指引下，當年勾勒的藍圖已由 Rust 重鑄落地——新一代 &lt;strong&gt;Rime 輸入法配方管理器&lt;/strong&gt;（&lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-cli&quot;&gt;&lt;code&gt;rime-cli&lt;/code&gt;&lt;/a&gt; 與升級後的 &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/plum&quot;&gt;&lt;code&gt;rime/plum&lt;/code&gt;&lt;/a&gt;）正式可用。無論使用 macOS 鼠鬚管、Windows 小狼毫，還是 Linux 下的 iBus / Fcitx / Fcitx5 與 emacs-rime，皆推薦升級體驗。&lt;/p&gt;</summary>
+        
+    </entry>
     <entry xml:lang="zh">
         <title>新譜的 Rime 輸入法配置管理器</title>
         <published>2018-04-22T22:28:54+00:00</published>

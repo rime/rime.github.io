@@ -76,6 +76,10 @@
         <lastmod>2018-04-22T22:28:54Z</lastmod>
     </url>
     <url>
+        <loc>https://rime.im/blog/rime-recipe-manager/</loc>
+        <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
         <loc>https://rime.im/blog/shishutang/</loc>
         <lastmod>2026-05-16</lastmod>
     </url>
@@ -168,6 +172,9 @@
     </url>
     <url>
         <loc>https://rime.im/tags/plum/</loc>
+    </url>
+    <url>
+        <loc>https://rime.im/tags/rime-cli/</loc>
     </url>
     <url>
         <loc>https://rime.im/tags/weasel/</loc>
