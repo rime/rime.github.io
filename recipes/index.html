@@ -152,58 +152,74 @@
 
         
         <div class="mypage">
-            <p><a rel="external" href="https://github.com/rime/home/wiki/Recipes">配方</a> 也記作 ℞，是由 <a rel="external" href="https://github.com/rime/plum">東風破 /plum/</a> 配置管理工具所支持的 Rime 數據分發形式。</p>
-<p>配方可以用來安裝輸入方案、修改配置、實現自定義功能。</p>
+            <p><a rel="external" href="https://github.com/rime/home/wiki/Recipes">配方</a> 也記作 ℞，是由 <a rel="external" href="https://github.com/rime/plum">東風破 <code>/plum/</code></a>（<a rel="external" href="https://github.com/lotem/rime-cli"><code>rime-cli</code></a>）所支持的 Rime 配置與數據分發形式。</p>
+<p>配方可以用來安裝輸入方案、掛載詞庫與語言模型、修改配置補丁、實現自定義功能。<br />
+安裝配方管理器與使用指南請見 <a rel="external" href="https://github.com/rime/plum">東風破 <code>/plum/</code></a>、<a rel="external" href="https://github.com/rime/home/wiki/Recipes">配方文檔</a>、<a rel="external" href="https://github.com/lotem/rime-cli/blob/master/docs/formats.md"><code>rime-cli</code> 格式參考</a>。</p>
 <p><span class="illustration"><img src="https://rime.im/recipes/rime-recipes.jpg" alt="Rime 輸入方案九宮格" /></span></p>
 <h3 id="庫藏配方一覽">庫藏配方一覽</h3>
+<p>官方配方名錄 <a rel="external" href="https://github.com/rime/plum/blob/master/catalog.toml"><code>catalog.toml</code></a>（已內置於 <code>rime-cli</code>）：</p>
+<ul>
+<li>配方集合與語言模型
+<ul>
+<li><code>℞ :preset</code> 預設基礎配方集</li>
+<li><code>℞ :extra</code> 擴展配方集</li>
+<li><code>℞ :all</code> 全量官方配方集</li>
+<li><code>℞ :octagram</code> <a rel="external" href="https://github.com/lotem/rime-octagram-data">八股文語言模型</a>（參數：<code>schema=&lt;方案標識&gt;</code>、<code>variant=hant|hans</code>）</li>
+</ul>
+</li>
+<li>基礎套件
 <ul>
 <li><code>℞ prelude</code> <a rel="external" href="https://github.com/rime/rime-prelude">基礎配置</a></li>
 <li><code>℞ essay</code> <a rel="external" href="https://github.com/rime/rime-essay">八股文</a>詞彙表</li>
+</ul>
+</li>
 <li>現代標準漢語
 <ul>
 <li><code>℞ luna-pinyin</code> <a rel="external" href="https://github.com/rime/rime-luna-pinyin">朙月拼音</a></li>
 <li><code>℞ terra-pinyin</code> <a rel="external" href="https://github.com/rime/rime-terra-pinyin">地球拼音</a></li>
 <li><code>℞ bopomofo</code> <a rel="external" href="https://github.com/rime/rime-bopomofo">注音</a></li>
+<li><code>℞ pinyin-simp</code> <a rel="external" href="https://github.com/rime/rime-pinyin-simp">袖珍簡化字拼音</a></li>
 </ul>
 </li>
 <li>拼音的變體
 <ul>
 <li><code>℞ double-pinyin</code> <a rel="external" href="https://github.com/rime/rime-double-pinyin">雙拼</a></li>
-<li><code>℞ stenotype</code> <a rel="external" href="https://github.com/rime/rime-stenotype">打字速記法</a></li>
 <li><code>℞ combo-pinyin</code> <a rel="external" href="https://github.com/rime/rime-combo-pinyin">宮保拼音</a>〔<a rel="external" href="https://github.com/rime/home/wiki/ComboPinyin">專題介紹</a>〕</li>
+<li><code>℞ stenotype</code> <a rel="external" href="https://github.com/rime/rime-stenotype">打字速記法</a></li>
 </ul>
 </li>
-<li>漢語方言
+<li>漢語方言與歷史音韻
 <ul>
+<li><code>℞ cantonese</code> <a rel="external" href="https://github.com/rime/rime-cantonese">粵語拼音</a></li>
 <li><code>℞ jyutping</code> <a rel="external" href="https://github.com/rime/rime-jyutping">粵拼</a></li>
 <li><code>℞ wugniu</code> <a rel="external" href="https://github.com/rime/rime-wugniu">吳語上海話</a></li>
-<li><code>℞ soutzoe</code> <a rel="external" href="https://github.com/rime/rime-soutzoe">蘇州話</a></li>
-</ul>
-</li>
-<li>歷史音韻
-<ul>
+<li><code>℞ soutzoe</code> <a rel="external" href="https://github.com/rime/rime-soutzoe">蘇州吳語</a></li>
 <li><code>℞ middle-chinese</code> <a rel="external" href="https://github.com/rime/rime-middle-chinese">中古漢語拼音</a></li>
 </ul>
 </li>
 <li>字形輸入
 <ul>
 <li><code>℞ stroke</code> <a rel="external" href="https://github.com/rime/rime-stroke">五筆畫</a></li>
-<li><code>℞ cangjie</code> <a rel="external" href="https://github.com/rime/rime-cangjie">倉頡</a></li>
+<li><code>℞ cangjie</code> <a rel="external" href="https://github.com/rime/rime-cangjie">倉頡五代</a></li>
 <li><code>℞ quick</code> <a rel="external" href="https://github.com/rime/rime-quick">速成</a></li>
-<li><code>℞ wubi</code> <a rel="external" href="https://github.com/rime/rime-wubi">五筆</a></li>
+<li><code>℞ wubi</code> <a rel="external" href="https://github.com/rime/rime-wubi">五筆字型</a></li>
+<li><code>℞ array</code> <a rel="external" href="https://github.com/rime/rime-array">行列三十</a></li>
+<li><code>℞ scj</code> <a rel="external" href="https://github.com/rime/rime-scj">快速倉頡</a></li>
 </ul>
 </li>
 <li>符號輸入
 <ul>
-<li><code>℞ emoji</code> <a rel="external" href="https://github.com/rime/rime-emoji">繪文字</a></li>
+<li><code>℞ emoji</code> <a rel="external" href="https://github.com/rime/rime-emoji">繪文字</a>（參數化子配方：<code>emoji:customize schema=&lt;方案標識&gt;</code>）</li>
 <li><code>℞ ipa</code> <a rel="external" href="https://github.com/rime/rime-ipa">國際音標</a></li>
 </ul>
 </li>
 </ul>
-<h3 id="客製化">客製化</h3>
-<p>用家可以用自己的 GitHub 帳號設立配方。舉例如下：</p>
+<h3 id="社區配方名錄">社區配方名錄</h3>
+<p>社區維護的第三方輸入方案收錄於獨立維護的 <a rel="external" href="https://github.com/rime/plum/blob/master/community.toml"><code>community.toml</code></a>，按語種與輸入法提供 <code>:community</code>、<code>:community-chinese</code>、<code>:community-shape</code> 等分類集合。啓用與查詢方式見 <a rel="external" href="https://github.com/rime/plum">東風破 <code>/plum/</code></a>。</p>
+<h3 id="客製化與個人配方">客製化與個人配方</h3>
+<p>用家可以用自己的 GitHub 帳號設立配方倉庫，通過 <code>rime install &lt;方家&gt;/&lt;倉庫名&gt; --frontend auto</code> 直接安裝，或以 <code>recipe.toml</code> 管理整套個人配置（詳見 <a rel="external" href="https://github.com/rime/home/wiki/Recipes">配方文檔</a>）。舉例如下：</p>
 <ul>
-<li><code>℞ lotem/rime-octagram-data</code> <a rel="external" href="https://github.com/lotem/rime-octagram-data">八股文</a>語言模型</li>
+<li><code>℞ lotem/my-rime</code> <a rel="external" href="https://github.com/lotem/my-rime">囧氏自用 Rime 配置</a>（個人配方示例）</li>
 <li><code>℞ lotem/rime-sancang</code> <a rel="external" href="https://github.com/lotem/rime-sancang">三碼蒼頡</a></li>
 <li><code>℞ lotem/rime-wubi98</code> <a rel="external" href="https://github.com/lotem/rime-wubi98">五筆 98 版</a></li>
 <li><code>℞ lotem/rime-zhengma</code> <a rel="external" href="https://github.com/lotem/rime-zhengma">鄭碼</a></li>

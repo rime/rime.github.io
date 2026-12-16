@@ -5,8 +5,96 @@
     <link rel="self" type="application/atom+xml" href="https://rime.im/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://rime.im"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-12-12T00:00:00+00:00</updated>
+    <updated>2026-12-16T00:00:00+00:00</updated>
     <id>https://rime.im/atom.xml</id>
+    <entry xml:lang="zh">
+        <title>配方</title>
+        <published>2026-12-16T00:00:00+00:00</published>
+        <updated>2026-12-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>佛振@式恕堂</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://rime.im/recipes/"/>
+        <id>https://rime.im/recipes/</id>
+        
+        <content type="html" xml:base="https://rime.im/recipes/">&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/home/wiki/Recipes&quot;&gt;配方&lt;/a&gt; 也記作 ℞，是由 &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/plum&quot;&gt;東風破 &lt;code&gt;/plum/&lt;/code&gt;&lt;/a&gt;（&lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-cli&quot;&gt;&lt;code&gt;rime-cli&lt;/code&gt;&lt;/a&gt;）所支持的 Rime 配置與數據分發形式。&lt;/p&gt;
+&lt;p&gt;配方可以用來安裝輸入方案、掛載詞庫與語言模型、修改配置補丁、實現自定義功能。&lt;br /&gt;
+安裝配方管理器與使用指南請見 &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/plum&quot;&gt;東風破 &lt;code&gt;/plum/&lt;/code&gt;&lt;/a&gt;、&lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/home/wiki/Recipes&quot;&gt;配方文檔&lt;/a&gt;、&lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-cli/blob/master/docs/formats.md&quot;&gt;&lt;code&gt;rime-cli&lt;/code&gt; 格式參考&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;span class=&quot;illustration&quot;&gt;&lt;img src=&quot;https://rime.im/recipes/rime-recipes.jpg&quot; alt=&quot;Rime 輸入方案九宮格&quot; /&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;h3 id=&quot;庫藏配方一覽&quot;&gt;庫藏配方一覽&lt;/h3&gt;
+&lt;p&gt;官方配方名錄 &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/plum/blob/master/catalog.toml&quot;&gt;&lt;code&gt;catalog.toml&lt;/code&gt;&lt;/a&gt;（已內置於 &lt;code&gt;rime-cli&lt;/code&gt;）：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;配方集合與語言模型
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;℞ :preset&lt;/code&gt; 預設基礎配方集&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ :extra&lt;/code&gt; 擴展配方集&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ :all&lt;/code&gt; 全量官方配方集&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ :octagram&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-octagram-data&quot;&gt;八股文語言模型&lt;/a&gt;（參數：&lt;code&gt;schema=&amp;lt;方案標識&amp;gt;&lt;/code&gt;、&lt;code&gt;variant=hant|hans&lt;/code&gt;）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;基礎套件
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;℞ prelude&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-prelude&quot;&gt;基礎配置&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ essay&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-essay&quot;&gt;八股文&lt;/a&gt;詞彙表&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;現代標準漢語
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;℞ luna-pinyin&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-luna-pinyin&quot;&gt;朙月拼音&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ terra-pinyin&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-terra-pinyin&quot;&gt;地球拼音&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ bopomofo&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-bopomofo&quot;&gt;注音&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ pinyin-simp&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-pinyin-simp&quot;&gt;袖珍簡化字拼音&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;拼音的變體
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;℞ double-pinyin&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-double-pinyin&quot;&gt;雙拼&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ combo-pinyin&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-combo-pinyin&quot;&gt;宮保拼音&lt;/a&gt;〔&lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/home/wiki/ComboPinyin&quot;&gt;專題介紹&lt;/a&gt;〕&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ stenotype&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-stenotype&quot;&gt;打字速記法&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;漢語方言與歷史音韻
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;℞ cantonese&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-cantonese&quot;&gt;粵語拼音&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ jyutping&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-jyutping&quot;&gt;粵拼&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ wugniu&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-wugniu&quot;&gt;吳語上海話&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ soutzoe&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-soutzoe&quot;&gt;蘇州吳語&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ middle-chinese&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-middle-chinese&quot;&gt;中古漢語拼音&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;字形輸入
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;℞ stroke&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-stroke&quot;&gt;五筆畫&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ cangjie&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-cangjie&quot;&gt;倉頡五代&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ quick&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-quick&quot;&gt;速成&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ wubi&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-wubi&quot;&gt;五筆字型&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ array&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-array&quot;&gt;行列三十&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ scj&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-scj&quot;&gt;快速倉頡&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;符號輸入
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;℞ emoji&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-emoji&quot;&gt;繪文字&lt;/a&gt;（參數化子配方：&lt;code&gt;emoji:customize schema=&amp;lt;方案標識&amp;gt;&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ ipa&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-ipa&quot;&gt;國際音標&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;社區配方名錄&quot;&gt;社區配方名錄&lt;/h3&gt;
+&lt;p&gt;社區維護的第三方輸入方案收錄於獨立維護的 &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/plum/blob/master/community.toml&quot;&gt;&lt;code&gt;community.toml&lt;/code&gt;&lt;/a&gt;，按語種與輸入法提供 &lt;code&gt;:community&lt;/code&gt;、&lt;code&gt;:community-chinese&lt;/code&gt;、&lt;code&gt;:community-shape&lt;/code&gt; 等分類集合。啓用與查詢方式見 &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/plum&quot;&gt;東風破 &lt;code&gt;/plum/&lt;/code&gt;&lt;/a&gt;。&lt;/p&gt;
+&lt;h3 id=&quot;客製化與個人配方&quot;&gt;客製化與個人配方&lt;/h3&gt;
+&lt;p&gt;用家可以用自己的 GitHub 帳號設立配方倉庫，通過 &lt;code&gt;rime install &amp;lt;方家&amp;gt;/&amp;lt;倉庫名&amp;gt; --frontend auto&lt;/code&gt; 直接安裝，或以 &lt;code&gt;recipe.toml&lt;/code&gt; 管理整套個人配置（詳見 &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/home/wiki/Recipes&quot;&gt;配方文檔&lt;/a&gt;）。舉例如下：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;℞ lotem/my-rime&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/my-rime&quot;&gt;囧氏自用 Rime 配置&lt;/a&gt;（個人配方示例）&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ lotem/rime-sancang&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-sancang&quot;&gt;三碼蒼頡&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ lotem/rime-wubi98&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-wubi98&quot;&gt;五筆 98 版&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ lotem/rime-zhengma&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-zhengma&quot;&gt;鄭碼&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;℞ lotem/rime-zhung&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-zhung&quot;&gt;中原官話&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        
+    </entry>
     <entry xml:lang="zh">
         <title>新一代 Rime 輸入法配方管理器：rime-cli 登場</title>
         <published>2026-12-12T00:00:00+00:00</published>
@@ -4815,78 +4903,6 @@ refactorï(RimeWithWeasel) simplify color parsing function (&lt;a rel=&quot;exte
 &lt;/figure&gt;
 &lt;p&gt;曲調早有構思，無奈某是門外漢，全憑直覺在打譜軟件中點選，勉強拼湊成曲，但願拋磚引玉。&lt;br /&gt;
 將曲譜上傳 &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-theme-music&quot;&gt;開源網站&lt;/a&gt;，以期行家裏手指點，修改潤色些許，哪敢奢求演繹續寫？&lt;/p&gt;</summary>
-        
-    </entry>
-    <entry xml:lang="zh">
-        <title>配方</title>
-        <published>2025-01-27T00:00:00+00:00</published>
-        <updated>2025-01-27T00:00:00+00:00</updated>
-        
-        <author>
-          <name>佛振@式恕堂</name>
-        </author>
-        
-        <link rel="alternate" type="text/html" href="https://rime.im/recipes/"/>
-        <id>https://rime.im/recipes/</id>
-        
-        <content type="html" xml:base="https://rime.im/recipes/">&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/home/wiki/Recipes&quot;&gt;配方&lt;/a&gt; 也記作 ℞，是由 &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/plum&quot;&gt;東風破 /plum/&lt;/a&gt; 配置管理工具所支持的 Rime 數據分發形式。&lt;/p&gt;
-&lt;p&gt;配方可以用來安裝輸入方案、修改配置、實現自定義功能。&lt;/p&gt;
-&lt;p&gt;&lt;span class=&quot;illustration&quot;&gt;&lt;img src=&quot;https://rime.im/recipes/rime-recipes.jpg&quot; alt=&quot;Rime 輸入方案九宮格&quot; /&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;h3 id=&quot;庫藏配方一覽&quot;&gt;庫藏配方一覽&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;℞ prelude&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-prelude&quot;&gt;基礎配置&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ essay&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-essay&quot;&gt;八股文&lt;/a&gt;詞彙表&lt;/li&gt;
-&lt;li&gt;現代標準漢語
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;℞ luna-pinyin&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-luna-pinyin&quot;&gt;朙月拼音&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ terra-pinyin&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-terra-pinyin&quot;&gt;地球拼音&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ bopomofo&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-bopomofo&quot;&gt;注音&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;拼音的變體
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;℞ double-pinyin&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-double-pinyin&quot;&gt;雙拼&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ stenotype&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-stenotype&quot;&gt;打字速記法&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ combo-pinyin&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-combo-pinyin&quot;&gt;宮保拼音&lt;/a&gt;〔&lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/home/wiki/ComboPinyin&quot;&gt;專題介紹&lt;/a&gt;〕&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;漢語方言
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;℞ jyutping&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-jyutping&quot;&gt;粵拼&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ wugniu&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-wugniu&quot;&gt;吳語上海話&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ soutzoe&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-soutzoe&quot;&gt;蘇州話&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;歷史音韻
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;℞ middle-chinese&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-middle-chinese&quot;&gt;中古漢語拼音&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;字形輸入
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;℞ stroke&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-stroke&quot;&gt;五筆畫&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ cangjie&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-cangjie&quot;&gt;倉頡&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ quick&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-quick&quot;&gt;速成&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ wubi&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-wubi&quot;&gt;五筆&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;符號輸入
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;℞ emoji&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-emoji&quot;&gt;繪文字&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ ipa&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rime/rime-ipa&quot;&gt;國際音標&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id=&quot;客製化&quot;&gt;客製化&lt;/h3&gt;
-&lt;p&gt;用家可以用自己的 GitHub 帳號設立配方。舉例如下：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;℞ lotem/rime-octagram-data&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-octagram-data&quot;&gt;八股文&lt;/a&gt;語言模型&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ lotem/rime-sancang&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-sancang&quot;&gt;三碼蒼頡&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ lotem/rime-wubi98&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-wubi98&quot;&gt;五筆 98 版&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ lotem/rime-zhengma&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-zhengma&quot;&gt;鄭碼&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;℞ lotem/rime-zhung&lt;/code&gt; &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lotem/rime-zhung&quot;&gt;中原官話&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-</content>
         
     </entry>
     <entry xml:lang="zh">
